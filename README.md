@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Manaswini%20K&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Data%20Science&descAlignY=60&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Manaswini%20Koratagiri&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20ML%20Practitioner%20%7C%20Data%20Science&descAlignY=60&descAlign=50" width="100%"/>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&multiline=false&width=700&lines=Building+Intelligent+Systems+at+Scale;LLM+Engineering+%7C+RAG+Pipelines+%7C+Vector+Search;Full+Stack+%7C+Cloud+%7C+Enterprise+AI;B.Tech+CS+(Data+Science)+%7C+CGPA+9.3%2F10)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&multiline=false&width=750&lines=Building+Intelligent+Systems+at+Scale;LLM+Workflows+%7C+RAG+Pipelines+%7C+Traceability+Automation;NLP+%7C+Computer+Vision+%7C+Explainable+AI;B.Tech+CS+(Data+Science)+%7C+CGPA+9.3%2F10)](https://git.io/typing-svg)
 
 </div>
 
@@ -23,7 +23,8 @@
 <div align="center">
 
 ![Location](https://img.shields.io/badge/📍-Hyderabad%2C%20India-7C3AED?style=flat-square&logoColor=white)
-![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Opportunities-22c55e?style=flat-square&logo=checkmark&logoColor=white)
+![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Opportunities-22c55e?style=flat-square&logoColor=white)
+![Research](https://img.shields.io/badge/Research-ICCCT%202026%20Paper%20Submitted-8B5CF6?style=flat-square&logoColor=white)
 
 </div>
 
@@ -54,20 +55,18 @@
 
 <img align="right" width="340" src="https://github-readme-stats.vercel.app/api?username=manaswini-k&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=4F46E5&text_color=C4B5FD&ring_color=7C3AED" />
 
-I am a **software engineer and AI/ML practitioner** specializing in building **production-grade intelligent systems** at the intersection of language models, semantic search, and enterprise data pipelines.
+I am a **Computer Science (Data Science) student and AI/ML practitioner** specializing in **Generative AI, LLM workflows, traceability automation, and interpretable machine learning** across domains including NLP, security analytics, and automotive software systems.
 
-Currently pursuing **B.Tech in Computer Science (Data Science)** with a **9.3 CGPA**, I bring hands-on experience from an **AI Engineering internship at ZF Friedrichshafen AG** — a global Fortune 500 automotive technology leader — where I shipped LLM-powered semantic QA systems and automated traceability tooling that operates at enterprise scale.
+Currently pursuing **B.Tech at CR Rao AIMSCS, Hyderabad** with a **9.3 CGPA**, I have accumulated **3 internships** spanning enterprise AI engineering, research-oriented data science, and applied analytics — building end-to-end pipelines that combine research rigour with production-readiness.
 
-My engineering philosophy centers on **product thinking**: every system I design is evaluated on latency, reliability, maintainability, and business impact — not just technical novelty.
-
-I approach **full stack development** with the same rigor as ML engineering, having built end-to-end systems spanning React frontends, Node/Express APIs, and vector-database-backed retrieval layers.
+My core strength is **bridging the gap between research and engineering**: I design systems that are not just technically sound but measurable, reproducible, and explainable — from AUTOSAR traceability automation at ZF to a ransomware classification pipeline under submission at ICCCT 2026.
 
 <br clear="right"/>
 
 **Open To:**
-- `AI / ML Engineering Roles` at product-based companies (FAANG, startups, deep tech)
-- `Full Stack Engineering` with AI integration
-- `Research Internships` in NLP, Information Retrieval, or Agentic AI
+- `AI / ML Engineering Roles` at product-based companies and deep tech startups
+- `Research Internships` in NLP, Information Retrieval, and Agentic AI
+- `Data Science & Applied ML` with strong evaluation frameworks
 - `Open Source Collaboration` on LLM tooling and developer infrastructure
 
 <br/>
@@ -79,16 +78,30 @@ I approach **full stack development** with the same rigor as ML engineering, hav
 <div align="center">
 
 ### Languages
-[![Skill Icons](https://skillicons.dev/icons?i=python,js,ts,java,cpp,bash,r&theme=dark)](https://skillicons.dev)
+[![Skill Icons](https://skillicons.dev/icons?i=python,c,js,bash,r&theme=dark)](https://skillicons.dev)
 
-### Frontend
-[![Skill Icons](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark)](https://skillicons.dev)
+### Frameworks & Libraries
+[![Skill Icons](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,flask,fastapi&theme=dark)](https://skillicons.dev)
 
 ### Backend & Databases
-[![Skill Icons](https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,sqlite,mongodb,postgres&theme=dark)](https://skillicons.dev)
+[![Skill Icons](https://skillicons.dev/icons?i=flask,mysql,mongodb,sqlite,postgres&theme=dark)](https://skillicons.dev)
 
 ### Cloud, DevOps & Tooling
-[![Skill Icons](https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,anaconda&theme=dark)](https://skillicons.dev)
+[![Skill Icons](https://skillicons.dev/icons?i=azure,git,github,linux,vscode,postman&theme=dark)](https://skillicons.dev)
+
+</div>
+
+<div align="center">
+
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face%20Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Sentence Transformers](https://img.shields.io/badge/Sentence--Transformers-7C3AED?style=flat-square&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-4F46E5?style=flat-square&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Sphinx](https://img.shields.io/badge/Sphinx-000000?style=flat-square&logo=sphinx&logoColor=white)
+![Azure Blob](https://img.shields.io/badge/Azure%20Blob%20Storage-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4F46E5?style=flat-square&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 </div>
 
@@ -102,14 +115,15 @@ I approach **full stack development** with the same rigor as ML engineering, hav
 
 | Domain | Proficiency | Details |
 |---|---|---|
-| **Large Language Models** | ████████████ Expert | Prompt engineering, fine-tuning, RLHF concepts, OpenAI / Anthropic APIs |
-| **Semantic Search & RAG** | ████████████ Expert | Sentence-Transformers, FAISS, ChromaDB, cosine similarity pipelines |
-| **Vector Databases** | ███████████░ Advanced | FAISS, ChromaDB, HNSW indexing, embedding storage & retrieval |
-| **NLP & Information Retrieval** | ███████████░ Advanced | BPE tokenization, TF-IDF, named entity recognition, traceability mining |
-| **Computer Vision** | ██████████░░ Advanced | MobileNetV2, Grad-CAM, TensorFlow/Keras, medical image classification |
-| **ML Engineering** | ███████████░ Advanced | Sklearn pipelines, Isolation Forest, feature engineering, model deployment |
-| **Big Data** | █████████░░░ Proficient | Apache Hadoop, Apache Pig, distributed data pipelines |
-| **Data Science** | ███████████░ Advanced | EDA, statistical modelling, Pandas, NumPy, Matplotlib, Seaborn |
+| **LLM Workflows & GenAI** | ████████████ Expert | Prompt engineering, LLM-based pipelines, enterprise AI copilot enablement |
+| **Semantic Search & RAG** | ████████████ Expert | Sentence-Transformers, FAISS, cosine similarity, retrieval pipelines |
+| **NLP & Information Retrieval** | ███████████░ Advanced | Traceability mining, keyword extraction, NER, OCR, social network analysis |
+| **Explainable AI** | ███████████░ Advanced | Grad-CAM, interpretable baselines (Logistic Regression), feature attribution |
+| **ML Engineering** | ███████████░ Advanced | Sklearn pipelines, Random Forest, Isolation Forest, SMOTE, class imbalance |
+| **Computer Vision** | ██████████░░ Advanced | MobileNetV2, TensorFlow/Keras, medical image classification |
+| **Security Analytics** | █████████░░░ Proficient | Ransomware classification, behavioral features, entropy-based analysis |
+| **Data Science & EDA** | ███████████░ Advanced | Statistical modelling, hypothesis testing, visualizations, Pandas, NumPy |
+| **Documentation Automation** | ███████████░ Advanced | AUTOSAR ARXML processing, Sphinx-RST pipelines, traceability annotation |
 
 </div>
 
@@ -120,101 +134,142 @@ I approach **full stack development** with the same rigor as ML engineering, hav
 ## 🚀 Featured Projects
 
 <details>
-<summary><b>🏥 AI-Based Medical Image Diagnosis System</b></summary>
+<summary><b>🔒 Ransomware vs Benign Software Classification — Research Paper (ICCCT 2026)</b></summary>
 <br/>
 
-An end-to-end **clinical-grade AI diagnostic system** for automated disease detection from medical images, built with production MLOps practices. The system leverages transfer learning on MobileNetV2 and provides model interpretability through Grad-CAM visualizations, enabling radiologists to understand model decisions rather than treat predictions as a black box.
-
-The application was deployed as an interactive Streamlit web application, providing real-time inference with explainability overlays — a critical requirement for clinical adoption.
+A **research-grade machine learning pipeline** for classifying ransomware and benign executable files using behavioral and entropy-based features including system call patterns. Designed with a focus on **explainability, class imbalance handling, and generalization analysis** — a conference paper has been submitted to **ICCCT 2026**.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | Python · TensorFlow · Keras · MobileNetV2 · Grad-CAM · Streamlit · OpenCV |
-| **Scale** | Multi-class classification across disease categories |
-| **Performance** | Transfer learning with fine-tuned classification head; sub-second inference |
-| **Interpretability** | Grad-CAM heatmap overlays for spatial attribution |
-| **Impact** | Bridges AI prediction and clinical interpretability for diagnostic assistance |
+| **Stack** | Python · Scikit-learn · Logistic Regression · SMOTE · Borderline-SMOTE · GAN · ROS |
+| **Scale** | Multi-class binary classification on behavioral feature corpus |
+| **Performance** | Comparative F1/precision/recall analysis across 4 oversampling strategies |
+| **Explainability** | Logistic Regression chosen as interpretable baseline; full coefficient analysis |
+| **Impact** | Conference paper submitted — ICCCT 2026 |
 | **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
 
 **Key Engineering Decisions:**
-- Chose **MobileNetV2** for its efficiency-accuracy tradeoff, enabling deployment on CPU-constrained environments
-- Implemented **Grad-CAM** to satisfy clinical interpretability requirements — predictions without attribution are clinically unacceptable
-- Designed a **modular inference pipeline** separating preprocessing, model forward pass, and visualization layers
-- Built a **Streamlit interface** enabling zero-configuration deployment for non-technical clinical users
+- **Logistic Regression** selected as the baseline for interpretability — black-box models are unacceptable in security-critical classification without attribution
+- Evaluated **4 oversampling techniques** (ROS, GAN, SMOTE, Borderline-SMOTE) to systematically study their effect on F1, precision, recall, and overfitting risk
+- Designed the pipeline for **reproducibility**: every experimental variant is version-controlled and evaluation metrics are logged
+- Full responsibility for **methodology design, experimentation, evaluation, and paper drafting**
 
 <br/>
 </details>
 
 <details>
-<summary><b>🔍 LLM Semantic QA System — ZF Friedrichshafen AG</b></summary>
+<summary><b>🏥 Predictive Analytics for Hospital Resource Usage</b></summary>
 <br/>
 
-An **enterprise-grade semantic question-answering system** built during my AI Engineering internship at ZF Friedrichshafen AG. The system enables engineers to query technical documentation using natural language, replacing manual keyword search with LLM-powered semantic understanding.
-
-Built on sentence-transformer embeddings and cosine similarity ranking, the system reduced information retrieval time for the engineering team and formed the foundation for automated traceability tooling across ZF's C Division (DIWIA team).
+A **machine learning system for predicting hospital bed occupancy** based on ICU capacity, ventilator availability, COVID-19 case counts, and infection scenarios. Designed to support operational decision-making and capacity planning with a reproducible, interpretable modelling pipeline.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | Python · Sentence-Transformers · FAISS · LLM APIs · Cosine Similarity |
-| **Scale** | Enterprise document corpus — ZF technical specifications and engineering docs |
+| **Stack** | Python · Scikit-learn · Random Forest · Pandas · Matplotlib · Seaborn |
+| **Scale** | Multi-feature regression across healthcare operational variables |
+| **Performance** | R² score of **0.85** — strong predictive accuracy for capacity planning |
+| **Impact** | Enables data-driven hospital resource allocation and proactive capacity management |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
+
+**Key Engineering Decisions:**
+- **Random Forest** selected for its robustness to multicollinearity across correlated healthcare features (ICU, ventilator, COVID metrics)
+- Feature engineering applied to encode infection scenario categorical variables without information leakage
+- Evaluation framed around **operational utility** (R² and residual analysis) rather than raw accuracy
+
+<br/>
+</details>
+
+<details>
+<summary><b>🤖 AUTOSAR Traceability Automation — ZF Friedrichshafen AG</b></summary>
+<br/>
+
+An **enterprise-grade traceability automation pipeline** built during my AI internship at ZF India, enabling automated requirement-to-code linking across AUTOSAR ARXML files and embedded C source code. Replaced manual annotation workflows with a structured, LLM-assisted injection pipeline.
+
+| Attribute | Details |
+|---|---|
+| **Stack** | Python · AUTOSAR ARXML · Sphinx · RST Documentation · LLMs · Flask |
+| **Scale** | Enterprise automotive software corpus — ZF C Division codebase |
+| **Performance** | Automated annotation injection at scale; Sphinx-based documentation build |
+| **Security** | On-premise processing; no proprietary code leaves internal infrastructure |
+| **Impact** | Eliminated manual cross-referencing; standardized traceability across engineering artifacts |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
+
+**Key Engineering Decisions:**
+- Chose **ARXML parsing** over regex-based extraction for robustness to schema variations across AUTOSAR component types
+- **Sphinx-RST pipeline** selected to integrate with ZF's existing documentation generation workflow without toolchain changes
+- Flask-based interface built for engineering teams to trigger traceability analysis interactively
+
+<br/>
+</details>
+
+<details>
+<summary><b>🔍 LLM Semantic QA & Dataset Querying System — ZF Friedrichshafen AG</b></summary>
+<br/>
+
+An **enterprise semantic question-answering system** enabling natural language querying of ZF technical documentation and engineering datasets. Designed transformer embedding pipelines and cosine similarity retrieval as the retrieval backbone, and contributed to internal AI copilot enablement by preparing structured knowledge pipelines.
+
+| Attribute | Details |
+|---|---|
+| **Stack** | Python · Sentence-Transformers · FAISS · LLM APIs · Cosine Similarity · Flask |
+| **Scale** | Enterprise document corpus — ZF technical specifications and engineering datasets |
 | **Performance** | Sub-second semantic retrieval; high-precision answer extraction |
 | **Security** | On-premise embedding generation; no document data leaves internal infrastructure |
-| **Impact** | Automated requirements traceability across engineering documentation |
+| **Impact** | Automated requirements traceability; reduced manual documentation lookup effort |
 | **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
 
 **Key Engineering Decisions:**
-- Chose **sentence-transformers** over sparse retrieval (BM25) for semantic coverage of domain-specific engineering terminology
-- Implemented **cosine similarity ranking** with configurable thresholds to tune precision/recall tradeoff
-- Designed the pipeline to be **model-agnostic** — embedding models can be swapped without downstream changes
-- Integrated traceability tooling that automatically links requirements to implementation artifacts
+- **Sentence-Transformers** over sparse BM25 retrieval for semantic coverage of domain-specific automotive engineering terminology
+- Cosine similarity with configurable thresholds to tune the precision/recall tradeoff per use case
+- Contributed to **AI copilot enablement** by preparing structured datasets, instruction sets, and contextual engineering knowledge pipelines
 
 <br/>
 </details>
 
 <details>
-<summary><b>🏭 DIWIA Asset Management System — ZF Internal Tool</b></summary>
+<summary><b>🗂 Smart File Organizer — Python Automation</b></summary>
 <br/>
 
-A **self-contained, single-file HTML asset management system** built for ZF's DIWIA team, embedding 187 real physical assets from Excel source data into a fully functional, deployable web interface. Designed with a dark industrial aesthetic aligned with ZF's manufacturing domain context.
-
-The system required zero external dependencies — all data, styles, and logic embedded in a single deployable HTML file, enabling air-gapped deployment in ZF's internal infrastructure.
+A **Python automation tool** for intelligent file classification and organization based on file types, with GitHub integration and resolution of large-file issues via Git history rewriting.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | Vanilla HTML · CSS · JavaScript · Excel data ingestion |
-| **Scale** | 187 real enterprise assets embedded and indexed |
-| **Performance** | Instant client-side search and filtering — zero server round-trips |
-| **Deployment** | Single-file, zero-dependency, air-gap compatible |
-| **Impact** | Replaced manual Excel tracking with interactive searchable asset registry |
+| **Stack** | Python · os · shutil · Git |
+| **Scale** | File system automation — configurable classification rules |
+| **Impact** | Eliminates manual file management overhead; demonstrates automation-first engineering mindset |
 | **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
-
-**Key Engineering Decisions:**
-- **Single-file architecture** was a hard constraint for ZF's deployment environment — no package managers or CDN access
-- Client-side search implemented with **trie-based prefix matching** for instant responsiveness
-- Asset data serialized into **embedded JavaScript objects** at build time — no runtime data fetching
-- Dark industrial UI theme built with **CSS custom properties** for consistency across components
 
 <br/>
 </details>
 
 <details>
-<summary><b>🔐 Fraud Detection Pipeline — Big Data Analytics</b></summary>
+<summary><b>🏃 Human Activity Recognition using ML Techniques</b></summary>
 <br/>
 
-A **distributed fraud detection system** designed for financial transaction datasets, built on the Hadoop ecosystem with an Isolation Forest anomaly detection model. The pipeline processes transactions at scale using Apache Pig for data transformation, with MongoDB as the operational store for flagged anomalies.
+A **sensor-data machine learning system** for real-time human activity recognition. Analyzed state-of-the-art HAR methodologies, evaluated multiple models for real-time performance, and conducted a comparative research review.
 
 | Attribute | Details |
 |---|---|
-| **Stack** | Python · Apache Hadoop · Apache Pig · Isolation Forest · MongoDB · Matplotlib |
-| **Scale** | Distributed processing across Hadoop cluster |
-| **Performance** | Batch anomaly scoring with configurable contamination threshold |
-| **Impact** | Demonstrates production-grade anomaly detection for financial fraud use cases |
+| **Stack** | Python · Scikit-learn · Pandas · NumPy · Sensor Data Processing |
+| **Scale** | Multi-class activity classification from accelerometer/gyroscope sensor streams |
+| **Performance** | Model benchmarking for real-time inference suitability |
+| **Impact** | Survey and implementation of SOTA HAR methodology with reproducible evaluation |
 | **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
 
-**Key Engineering Decisions:**
-- **Isolation Forest** selected for its O(n log n) training complexity and strong performance on high-dimensional tabular data without requiring labeled fraud examples
-- **Apache Pig** abstracts MapReduce complexity, enabling SQL-like transformation logic at Hadoop scale
-- MongoDB chosen as output store for its flexible schema — fraud feature vectors vary in dimensionality across transaction types
+<br/>
+</details>
+
+<details>
+<summary><b>🍷 Hypothesis Testing on Wine Quality Dataset</b></summary>
+<br/>
+
+A **statistical inference study** performing a one-sample t-test on a wine quality dataset, revealing a significant deviation from the benchmark quality mean (p = 0.0005), with analysis of acidity and alcohol content as quality drivers.
+
+| Attribute | Details |
+|---|---|
+| **Stack** | Python · SciPy · Pandas · Seaborn · Matplotlib |
+| **Findings** | p = 0.0005 — significant deviation from benchmark quality mean confirmed |
+| **Impact** | Demonstrates rigorous hypothesis-driven data analysis for quality benchmarking research |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
 
 <br/>
 </details>
@@ -227,18 +282,20 @@ A **distributed fraud detection system** designed for financial transaction data
 
 <div align="center">
 
-### AI Engineering Intern
-**ZF Friedrichshafen AG** · Internship
-*2024*
+### AI Intern
+**ZF India Private Limited** · Internship
+*Sep 2025 – Jun 2026*
 
 </div>
 
-ZF Friedrichshafen AG is a global Fortune 500 automotive technology supplier with operations across 160+ countries. Within the **C Division / DIWIA team**, I contributed to the design and delivery of AI-powered engineering tools that directly augmented the productivity of the technical documentation and requirements management workflows.
+ZF Friedrichshafen AG is a global Fortune 500 automotive technology supplier operating across 160+ countries. Within the AI team, I contributed end-to-end to intelligent automation systems for automotive software documentation and traceability workflows.
 
-- Built a **production LLM-based semantic QA system** enabling natural language querying of technical documentation using sentence-transformer embeddings and cosine similarity retrieval
-- Engineered **automated requirements traceability tooling** that linked engineering specifications to implementation artifacts, reducing manual cross-referencing effort
-- Delivered a **self-contained HTML asset management system** embedding 187 enterprise assets into a zero-dependency, air-gap-deployable interface for the DIWIA team
-- Operated within an **enterprise software development lifecycle** — requirements gathering, design review, iterative delivery, and stakeholder sign-off
+- Developed **AI-driven automation pipelines** for automotive software traceability, dataset querying, and documentation workflows using Python, LLMs, and vector embeddings
+- Built **scalable ARXML-to-RST documentation automation pipelines** and integrated Sphinx-based documentation workflows for structured engineering documentation
+- Automated **requirement-to-code traceability** by parsing AUTOSAR ARXML files and injecting standardized traceability annotations into embedded C source code
+- Designed **semantic similarity and LLM-based systems** for linking use cases, test cases, and engineering artifacts using transformer embeddings and cosine similarity
+- Contributed to **internal AI copilot enablement** by preparing structured datasets, instruction sets, and contextual engineering knowledge pipelines for enterprise workflows
+- Developed **Flask-based interfaces** for automated traceability analysis and engineering dataset interaction
 
 <div align="center">
 
@@ -246,8 +303,63 @@ ZF Friedrichshafen AG is a global Fortune 500 automotive technology supplier wit
 ![LLM Engineering](https://img.shields.io/badge/LLM%20Engineering-7C3AED?style=flat-square&logoColor=white)
 ![Sentence Transformers](https://img.shields.io/badge/Sentence--Transformers-4F46E5?style=flat-square&logoColor=white)
 ![FAISS](https://img.shields.io/badge/FAISS-6D28D9?style=flat-square&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG%20Pipelines-8B5CF6?style=flat-square&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![AUTOSAR](https://img.shields.io/badge/AUTOSAR%20ARXML-8B5CF6?style=flat-square&logoColor=white)
+![Sphinx](https://img.shields.io/badge/Sphinx-000000?style=flat-square&logo=sphinx&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Azure Blob](https://img.shields.io/badge/Azure%20Blob-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### Data Science Intern
+**SB Solutions** · Internship
+*Feb 2025 – Jun 2025*
+
+</div>
+
+Led five end-to-end research-oriented project phases spanning NLP, OCR, social network analysis, and keyword extraction in a structured research-and-engineering hybrid role.
+
+- **Designed experiments, trained models, evaluated performance**, and validated inference pipelines using Postman for API-level testing
+- Led projects across **NLP, OCR, social network analysis, and keyword extraction** with full ownership from dataset selection to evaluation
+- **Deployed reproducible research artifacts** via GitHub and Azure cloud storage, emphasizing scalability and evaluation transparency
+- Maintained rigorous **evaluation documentation** with quantified performance metrics across all project phases
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-7C3AED?style=flat-square&logoColor=white)
+![OCR](https://img.shields.io/badge/OCR-4F46E5?style=flat-square&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure%20Blob-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### Data Science Intern
+**Cognifyz Technologies** · Internship
+*Jun 2025 – Jul 2025*
+
+</div>
+
+Applied statistical techniques and Python-based tools to analyze restaurant datasets, uncover trends, and build predictive models.
+
+- Applied **Pandas, Seaborn, and Scikit-learn** to analyze restaurant datasets and surface actionable business trends
+- Created **insightful visualizations** and performed feature engineering to support data-driven business decisions
+- Built **predictive models** on structured tabular data with reproducible evaluation pipelines
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4F46E5?style=flat-square&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 
 </div>
 
@@ -261,12 +373,29 @@ ZF Friedrichshafen AG is a global Fortune 500 automotive technology supplier wit
 
 | Recognition | Details |
 |---|---|
-| 🎖 **Academic Excellence** | 9.3 CGPA in B.Tech Computer Science (Data Science) |
-| 🏭 **Enterprise AI Deployment** | Shipped production AI tooling at ZF Friedrichshafen AG (Fortune 500) |
-| 🔬 **Research-Oriented Engineering** | Built and documented novel semantic retrieval systems for domain-specific corpora |
-| 📊 **Data Science Competition Participant** | Competed in Kaggle and institutional data science challenges |
-| 💡 **Open Source Contributor** | Active contributions to developer tooling and AI/ML projects |
-| 🎓 **Dean's List Equivalent** | Consistently ranked in top academic cohort across CS programme |
+| 🎖 **Academic Excellence** | 9.3 CGPA in B.Tech Computer Science (Data Science) at CR Rao AIMSCS |
+| 📄 **Research Publication** | Conference paper submitted to **ICCCT 2026** — Ransomware vs Benign Classification using ML |
+| 🏭 **Enterprise AI Engineering** | Shipped production AI and traceability automation at **ZF India (Fortune 500)** — 9-month internship |
+| 🏅 **ANVESHA 2.0 Qualified Finalist** | National Quiz on Official Statistics — Ministry of Statistics & Programme Implementation / NSO (2025) |
+| 🖥 **Microsoft Power BI Bootcamp** | Participated in Power BI Restart Bootcamp at Microsoft — hands-on DAX and data visualization (2025) |
+| 🌍 **Community Engagement** | Participated in marathon in support of Grace Cancer Foundation — cancer awareness initiative |
+| 🤖 **IIIT Hyderabad AI/ML Lab** | Completed hands-on AI/ML training with model development and lab project contributions at IIIT Hyderabad |
+
+</div>
+
+<br/>
+
+---
+
+## 🎓 Trainings
+
+<div align="center">
+
+| Programme | Provider | Details |
+|---|---|---|
+| **AI/ML Programme** | IIIT Hyderabad | Hands-on training in AI/ML; multiple model development and data analysis assignments; lab project contributions |
+| **Google Developer Group (GDG)** | On-campus Workshops | Software development and emerging technology workshops |
+| **HCL Project Sunshine** | HCL Technologies | Practical DevOps tools, deployment, and automation workflow training |
 
 </div>
 
@@ -278,26 +407,27 @@ ZF Friedrichshafen AG is a global Fortune 500 automotive technology supplier wit
 
 <div align="center">
 
-### ☁️ Amazon Web Services
+### 🔮 Forage / Tata
 
-[![AWS Cloud Foundations](https://img.shields.io/badge/AWS-Cloud%20Foundations-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/training/)
-[![AWS Machine Learning](https://img.shields.io/badge/AWS-Machine%20Learning%20Foundations-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/training/)
+[![Tata GenAI Data Analytics](https://img.shields.io/badge/Tata-GenAI%20Powered%20Data%20Analytics%20Simulation-6D28D9?style=for-the-badge&logo=databricks&logoColor=white)](https://www.theforage.com/)
 
-### 🔷 Oracle
+### ☁️ Google / Coursera / Simplilearn
 
-[![Oracle Cloud Infrastructure](https://img.shields.io/badge/Oracle-Cloud%20Infrastructure%20Foundations-F80000?style=for-the-badge&logo=oracle&logoColor=white)](https://education.oracle.com/)
-[![Oracle Data Management](https://img.shields.io/badge/Oracle-Data%20Management-F80000?style=for-the-badge&logo=oracle&logoColor=white)](https://education.oracle.com/)
+[![Google AI Essentials](https://img.shields.io/badge/Google-AI%20Essentials-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://coursera.org/)
+[![Google Digital Transformation](https://img.shields.io/badge/Google%20Cloud-Digital%20Transformation-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)](https://simplilearn.com/)
+[![GenAI Study Jams](https://img.shields.io/badge/Google%20GDG-GenAI%20Study%20Jams-34A853?style=for-the-badge&logo=google&logoColor=white)](https://gdg.community.dev/)
 
-### 🎓 NPTEL
+### 🔐 Security & Networking
 
-[![NPTEL Python](https://img.shields.io/badge/NPTEL-Programming%20in%20Python-0078D4?style=for-the-badge&logo=python&logoColor=white)](https://nptel.ac.in/)
-[![NPTEL Data Science](https://img.shields.io/badge/NPTEL-Data%20Science%20for%20Engineers-0078D4?style=for-the-badge&logo=numpy&logoColor=white)](https://nptel.ac.in/)
-[![NPTEL Machine Learning](https://img.shields.io/badge/NPTEL-Introduction%20to%20Machine%20Learning-0078D4?style=for-the-badge&logo=tensorflow&logoColor=white)](https://nptel.ac.in/)
+[![Cybersecurity Foundations](https://img.shields.io/badge/LinkedIn%20Learning-Cybersecurity%20Foundations-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/learning)
 
-### 🌐 Cisco
+### 📊 Analytics & BI
 
-[![Cisco Network Essentials](https://img.shields.io/badge/Cisco-Network%20Essentials-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.netacad.com/)
-[![Cisco Cybersecurity](https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.netacad.com/)
+[![Power BI](https://img.shields.io/badge/Office%20Master-Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://officemaster.com/)
+
+### 🐍 Programming
+
+[![Python Bootcamp](https://img.shields.io/badge/Udemy-Complete%20Python%20Bootcamp-EC5252?style=for-the-badge&logo=udemy&logoColor=white)](https://udemy.com/)
 
 </div>
 
@@ -384,31 +514,31 @@ ZF Friedrichshafen AG is a global Fortune 500 automotive technology supplier wit
 ```yaml
 current_focus:
   learning:
-    - "Advanced DSA: Topological Sort, Dijkstra, Dynamic Programming"
-    - "System Design: Distributed systems, scalable architecture patterns"
+    - "Advanced DSA: Topological Sort, Dynamic Programming, Graph Algorithms"
+    - "ML Systems: Model serving, vector indexing at scale, MLOps best practices"
     - "Agentic AI: Multi-agent orchestration, tool-use, memory systems"
-    - "ML Systems: Model serving, vector indexing at scale, MLOps"
+    - "System Design: Distributed systems, scalable architecture patterns"
 
   building:
     - "Production RAG pipelines with multi-stage retrieval and reranking"
-    - "Full-stack AI applications with Next.js and FastAPI backends"
+    - "Explainable ML systems with rigorous evaluation frameworks"
     - "Open-source LLM tooling and developer productivity systems"
 
   exploring:
+    - "GraphRAG: Graph-based retrieval augmented generation"
     - "Frontier model capabilities: reasoning, code generation, multimodality"
-    - "Graph-based retrieval augmented generation (GraphRAG)"
     - "Efficient inference: quantization, speculative decoding, KV-cache optimization"
 
   open_to:
-    - "AI/ML Engineering roles at product-based companies"
-    - "Full-stack engineering with AI integration"
-    - "Research internships in NLP and Information Retrieval"
-    - "Open-source collaboration on LLM and developer tooling"
+    - "AI/ML Engineering roles at product-based companies and deep tech startups"
+    - "Research internships in NLP, Information Retrieval, and Explainable AI"
+    - "Data Science roles with emphasis on rigorous evaluation and reproducibility"
+    - "Open-source collaboration on LLM tooling and ML infrastructure"
 
-  target_companies:
-    tier_1: ["Google", "Amazon", "Microsoft", "Meta", "Apple"]
-    product_based: ["Zepto", "Swiggy", "Razorpay", "CRED", "Groww", "PhonePe"]
-    deep_tech: ["Cohere", "Mistral", "Hugging Face", "Scale AI"]
+  research_interests:
+    - "Security analytics and malware classification"
+    - "LLM-assisted software engineering and traceability"
+    - "Human Activity Recognition and sensor-based ML"
 ```
 
 <br/>
@@ -432,7 +562,7 @@ current_focus:
 
 <div align="center">
 
-*"Engineers who understand the product build systems that matter. Engineers who understand the user build systems that last."*
+*"The best AI systems aren't just accurate — they are explainable, reproducible, and built to be understood."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=fadeIn" width="100%"/>
 
