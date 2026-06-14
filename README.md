@@ -41,8 +41,6 @@
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=manaswini-k&color=7C3AED&style=flat-square&label=Profile+Views)
-![GitHub Followers](https://img.shields.io/github/followers/manaswini-k?color=4F46E5&style=flat-square&logo=github&label=Followers)
 ![GitHub Stars](https://img.shields.io/github/stars/manaswini-k?color=6D28D9&style=flat-square&logo=github&label=Stars)
 
 </div>
@@ -469,14 +467,6 @@ Applied statistical techniques and Python-based tools to analyze restaurant data
 
 ---
 
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=manaswini-k&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7&title=MultiLanguage,Commits,Repositories,Stars,Followers,Issues,PullRequest)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
 <br/>
 
 ---
@@ -552,7 +542,6 @@ current_focus:
 [![Gmail](https://img.shields.io/badge/Gmail-Drop%20a%20Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manaswini.k@email.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/manaswini-k)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manaswini-k)
-[![Portfolio](https://img.shields.io/badge/Portfolio-See%20More-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/manaswini-k)
 
 </div>
 
@@ -563,6 +552,7 @@ current_focus:
 <div align="center">
 
 *"The best AI systems aren't just accurate — they are explainable, reproducible, and built to be understood."*
+*"Engineers who understand the product build systems that matter. Engineers who understand the user build systems that last."*
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=fadeIn" width="100%"/>
 
