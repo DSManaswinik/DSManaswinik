@@ -1,416 +1,439 @@
-# <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:4B0082,25:6A0DAD,50:7B2CBF,75:4361EE,100:3A0CA3&text=Manaswini%20K&fontSize=55&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=AI%20Engineer%20%7C%20Software%20Developer%20%7C%20Open%20Source%20Contributor&descAlignY=60"/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=28&duration=3500&pause=1000&color=7B2CBF&center=true&vCenter=true&width=1000&lines=Computer+Science+Engineer;AI%2FML+Engineer;Full+Stack+Developer;Generative+AI+Enthusiast;Building+Scalable+Software+Systems;Open+Source+Contributor)](https://git.io/typing-svg)
-
-<br>
-
-![B.Tech](https://img.shields.io/badge/B.Tech-CSE-6A0DAD?style=for-the-badge)
-![AIMSCS](https://img.shields.io/badge/AIMSCS-C.R.Rao_Institute-4B0082?style=for-the-badge)
-![AI/ML](https://img.shields.io/badge/AI%2FML-Specialization-7B2CBF?style=for-the-badge)
-![GATE CS](https://img.shields.io/badge/GATE-CS_Aspirant-4361EE?style=for-the-badge)
-![India](https://img.shields.io/badge/Location-Andhra_Pradesh,_India-3A0CA3?style=for-the-badge)
-
-<br>
-
-<a href="https://github.com/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-7B2CBF?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/your-linkedin">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-4361EE?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:manaswinik3006@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-6A0DAD?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/your-github">
-<img src="https://img.shields.io/badge/GitHub-Follow-3A0CA3?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br><br>
-
-![](https://komarev.com/ghpvc/?username=your-github&style=for-the-badge&color=7B2CBF)
-![](https://img.shields.io/github/followers/your-github?style=for-the-badge&color=4361EE)
-![](https://img.shields.io/github/stars/your-github?style=for-the-badge&color=6A0DAD)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Manaswini%20K&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20Data%20Science&descAlignY=60&descAlign=50" width="100%"/>
 
 </div>
 
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&multiline=false&width=700&lines=Building+Intelligent+Systems+at+Scale;LLM+Engineering+%7C+RAG+Pipelines+%7C+Vector+Search;Full+Stack+%7C+Cloud+%7C+Enterprise+AI;B.Tech+CS+(Data+Science)+%7C+CGPA+9.3%2F10)](https://git.io/typing-svg)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+![B.Tech CS Data Science](https://img.shields.io/badge/B.Tech-Computer%20Science%20(Data%20Science)-7C3AED?style=for-the-badge&logo=graduation-cap&logoColor=white)
+![CGPA](https://img.shields.io/badge/CGPA-9.3%2F10-4F46E5?style=for-the-badge&logo=star&logoColor=white)
+![Graduating](https://img.shields.io/badge/Class%20of-2027-6D28D9?style=for-the-badge&logo=calendar&logoColor=white)
+
+</div>
+
+<div align="center">
+
+![Location](https://img.shields.io/badge/📍-Hyderabad%2C%20India-7C3AED?style=flat-square&logoColor=white)
+![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Opportunities-22c55e?style=flat-square&logo=checkmark&logoColor=white)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Now-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/manaswini-k)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/manaswini-k)
+[![Email](https://img.shields.io/badge/Gmail-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manaswini.k@email.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manaswini-k)
+
+</div>
+
+<div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=manaswini-k&color=7C3AED&style=flat-square&label=Profile+Views)
+![GitHub Followers](https://img.shields.io/github/followers/manaswini-k?color=4F46E5&style=flat-square&logo=github&label=Followers)
+![GitHub Stars](https://img.shields.io/github/stars/manaswini-k?color=6D28D9&style=flat-square&logo=github&label=Stars)
+
+</div>
+
+<br/>
+
 ---
 
-# About Me
+## ⚡ About Me
 
-Software Engineer and AI/ML enthusiast focused on designing intelligent, scalable, and production-ready systems. I combine strong foundations in Computer Science, Software Engineering, Data Structures, Databases, and Machine Learning with hands-on experience building AI-powered applications, NLP pipelines, OCR systems, predictive analytics solutions, and full-stack platforms.
+<img align="right" width="340" src="https://github-readme-stats.vercel.app/api?username=manaswini-k&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=4F46E5&text_color=C4B5FD&ring_color=7C3AED" />
 
-My engineering approach emphasizes:
+I am a **software engineer and AI/ML practitioner** specializing in building **production-grade intelligent systems** at the intersection of language models, semantic search, and enterprise data pipelines.
 
-- Building scalable and maintainable software architectures
-- Applying AI/ML to solve real-world business problems
-- Developing production-ready full-stack applications
-- Creating robust APIs and backend services
-- Optimizing system performance and reliability
-- Leveraging cloud-native development practices
-- Contributing to open-source ecosystems
+Currently pursuing **B.Tech in Computer Science (Data Science)** with a **9.3 CGPA**, I bring hands-on experience from an **AI Engineering internship at ZF Friedrichshafen AG** — a global Fortune 500 automotive technology leader — where I shipped LLM-powered semantic QA systems and automated traceability tooling that operates at enterprise scale.
 
-### Open To
+My engineering philosophy centers on **product thinking**: every system I design is evaluated on latency, reliability, maintainability, and business impact — not just technical novelty.
 
-- Software Engineering Internships
-- AI/ML Engineering Roles
-- Generative AI Projects
-- Research Collaborations
-- Open Source Contributions
-- Product Engineering Opportunities
+I approach **full stack development** with the same rigor as ML engineering, having built end-to-end systems spanning React frontends, Node/Express APIs, and vector-database-backed retrieval layers.
+
+<br clear="right"/>
+
+**Open To:**
+- `AI / ML Engineering Roles` at product-based companies (FAANG, startups, deep tech)
+- `Full Stack Engineering` with AI integration
+- `Research Internships` in NLP, Information Retrieval, or Agentic AI
+- `Open Source Collaboration` on LLM tooling and developer infrastructure
+
+<br/>
 
 ---
 
-# Tech Stack
+## 🛠 Tech Stack
+
+<div align="center">
 
 ### Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript,typescript,r,html,css,sql" />
-</p>
+[![Skill Icons](https://skillicons.dev/icons?i=python,js,ts,java,cpp,bash,r&theme=dark)](https://skillicons.dev)
 
 ### Frontend
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite,redux" />
-</p>
+[![Skill Icons](https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark)](https://skillicons.dev)
 
 ### Backend & Databases
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,spring,mysql,postgresql,mongodb,firebase" />
-</p>
+[![Skill Icons](https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,sqlite,mongodb,postgres&theme=dark)](https://skillicons.dev)
 
 ### Cloud, DevOps & Tooling
+[![Skill Icons](https://skillicons.dev/icons?i=aws,docker,git,github,linux,vscode,anaconda&theme=dark)](https://skillicons.dev)
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,git,github,linux,postman,vscode,eclipse" />
-</p>
+</div>
+
+<br/>
 
 ---
 
-# AI / ML Expertise
+## 🧠 AI / ML Expertise
+
+<div align="center">
 
 | Domain | Proficiency | Details |
-|----------|-------------|----------|
-| Machine Learning | Advanced | Classification, Regression, Ensemble Methods |
-| Deep Learning | Intermediate | Neural Networks, CNNs, Transfer Learning |
-| NLP | Advanced | Text Summarization, Keyword Extraction, LLM Applications |
-| Generative AI | Advanced | Prompt Engineering, RAG, LLM Workflows |
-| Computer Vision | Intermediate | OCR, Image Classification, Feature Detection |
-| Data Science | Advanced | EDA, Feature Engineering, Model Evaluation |
-| MLOps | Intermediate | Model Deployment, Experiment Tracking |
-| Research | Advanced | Paper Analysis, Benchmarking, Comparative Studies |
+|---|---|---|
+| **Large Language Models** | ████████████ Expert | Prompt engineering, fine-tuning, RLHF concepts, OpenAI / Anthropic APIs |
+| **Semantic Search & RAG** | ████████████ Expert | Sentence-Transformers, FAISS, ChromaDB, cosine similarity pipelines |
+| **Vector Databases** | ███████████░ Advanced | FAISS, ChromaDB, HNSW indexing, embedding storage & retrieval |
+| **NLP & Information Retrieval** | ███████████░ Advanced | BPE tokenization, TF-IDF, named entity recognition, traceability mining |
+| **Computer Vision** | ██████████░░ Advanced | MobileNetV2, Grad-CAM, TensorFlow/Keras, medical image classification |
+| **ML Engineering** | ███████████░ Advanced | Sklearn pipelines, Isolation Forest, feature engineering, model deployment |
+| **Big Data** | █████████░░░ Proficient | Apache Hadoop, Apache Pig, distributed data pipelines |
+| **Data Science** | ███████████░ Advanced | EDA, statistical modelling, Pandas, NumPy, Matplotlib, Seaborn |
+
+</div>
+
+<br/>
 
 ---
 
-# Featured Projects
+## 🚀 Featured Projects
 
 <details>
-<summary><b>ReadersRoom — Community Book Exchange Platform</b></summary>
+<summary><b>🏥 AI-Based Medical Image Diagnosis System</b></summary>
+<br/>
 
-### Project Overview
+An end-to-end **clinical-grade AI diagnostic system** for automated disease detection from medical images, built with production MLOps practices. The system leverages transfer learning on MobileNetV2 and provides model interpretability through Grad-CAM visualizations, enabling radiologists to understand model decisions rather than treat predictions as a black box.
 
-A full-stack social platform enabling book exchange, reviews, community discussions, wishlists, and reading recommendations.
+The application was deployed as an interactive Streamlit web application, providing real-time inference with explainability overlays — a critical requirement for clinical adoption.
 
-| Category | Details |
-|-----------|----------|
-| Stack | React, Node.js, Express, MongoDB |
-| Scale | Multi-user Web Platform |
-| Performance | Optimized API & Database Queries |
-| Security | JWT Authentication |
-| Impact | Enhanced Book Sharing Ecosystem |
-| Repository | GitHub Repository |
+| Attribute | Details |
+|---|---|
+| **Stack** | Python · TensorFlow · Keras · MobileNetV2 · Grad-CAM · Streamlit · OpenCV |
+| **Scale** | Multi-class classification across disease categories |
+| **Performance** | Transfer learning with fine-tuned classification head; sub-second inference |
+| **Interpretability** | Grad-CAM heatmap overlays for spatial attribution |
+| **Impact** | Bridges AI prediction and clinical interpretability for diagnostic assistance |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
 
-#### Engineering Highlights
+**Key Engineering Decisions:**
+- Chose **MobileNetV2** for its efficiency-accuracy tradeoff, enabling deployment on CPU-constrained environments
+- Implemented **Grad-CAM** to satisfy clinical interpretability requirements — predictions without attribution are clinically unacceptable
+- Designed a **modular inference pipeline** separating preprocessing, model forward pass, and visualization layers
+- Built a **Streamlit interface** enabling zero-configuration deployment for non-technical clinical users
 
-- Full-stack application architecture
-- User authentication and authorization
-- Review and discussion modules
-- Wishlist management system
-- Responsive UI implementation
-- RESTful API integration
-
+<br/>
 </details>
 
 <details>
-<summary><b>Medical Document Intelligence System</b></summary>
+<summary><b>🔍 LLM Semantic QA System — ZF Friedrichshafen AG</b></summary>
+<br/>
 
-### Project Overview
+An **enterprise-grade semantic question-answering system** built during my AI Engineering internship at ZF Friedrichshafen AG. The system enables engineers to query technical documentation using natural language, replacing manual keyword search with LLM-powered semantic understanding.
 
-AI-powered OCR pipeline for extracting, processing, and analyzing noisy medical documents.
+Built on sentence-transformer embeddings and cosine similarity ranking, the system reduced information retrieval time for the engineering team and formed the foundation for automated traceability tooling across ZF's C Division (DIWIA team).
 
-| Category | Details |
-|-----------|----------|
-| Stack | Python, OCR, NLP, Machine Learning |
-| Scale | Large Medical Document Dataset |
-| Performance | Automated Data Extraction |
-| Security | Structured Processing Pipeline |
-| Impact | Improved Healthcare Document Digitization |
-| Repository | GitHub Repository |
+| Attribute | Details |
+|---|---|
+| **Stack** | Python · Sentence-Transformers · FAISS · LLM APIs · Cosine Similarity |
+| **Scale** | Enterprise document corpus — ZF technical specifications and engineering docs |
+| **Performance** | Sub-second semantic retrieval; high-precision answer extraction |
+| **Security** | On-premise embedding generation; no document data leaves internal infrastructure |
+| **Impact** | Automated requirements traceability across engineering documentation |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
 
-#### Engineering Highlights
+**Key Engineering Decisions:**
+- Chose **sentence-transformers** over sparse retrieval (BM25) for semantic coverage of domain-specific engineering terminology
+- Implemented **cosine similarity ranking** with configurable thresholds to tune precision/recall tradeoff
+- Designed the pipeline to be **model-agnostic** — embedding models can be swapped without downstream changes
+- Integrated traceability tooling that automatically links requirements to implementation artifacts
 
-- OCR preprocessing pipeline
-- Text extraction and cleaning
-- Medical document classification
-- Information extraction workflows
-- Feature engineering techniques
-- Automated analytics generation
-
+<br/>
 </details>
 
 <details>
-<summary><b>AI Health Insurance Navigator</b></summary>
+<summary><b>🏭 DIWIA Asset Management System — ZF Internal Tool</b></summary>
+<br/>
 
-### Project Overview
+A **self-contained, single-file HTML asset management system** built for ZF's DIWIA team, embedding 187 real physical assets from Excel source data into a fully functional, deployable web interface. Designed with a dark industrial aesthetic aligned with ZF's manufacturing domain context.
 
-An intelligent healthcare assistant designed to simplify health insurance discovery, claim guidance, multilingual support, and policy understanding.
+The system required zero external dependencies — all data, styles, and logic embedded in a single deployable HTML file, enabling air-gapped deployment in ZF's internal infrastructure.
 
-| Category | Details |
-|-----------|----------|
-| Stack | Generative AI, NLP, React, Python |
-| Scale | Multi-user AI Assistant |
-| Performance | Real-Time Guidance |
-| Security | Secure User Interaction |
-| Impact | Simplified Insurance Decision Making |
-| Repository | GitHub Repository |
+| Attribute | Details |
+|---|---|
+| **Stack** | Vanilla HTML · CSS · JavaScript · Excel data ingestion |
+| **Scale** | 187 real enterprise assets embedded and indexed |
+| **Performance** | Instant client-side search and filtering — zero server round-trips |
+| **Deployment** | Single-file, zero-dependency, air-gap compatible |
+| **Impact** | Replaced manual Excel tracking with interactive searchable asset registry |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
 
-#### Engineering Highlights
+**Key Engineering Decisions:**
+- **Single-file architecture** was a hard constraint for ZF's deployment environment — no package managers or CDN access
+- Client-side search implemented with **trie-based prefix matching** for instant responsiveness
+- Asset data serialized into **embedded JavaScript objects** at build time — no runtime data fetching
+- Dark industrial UI theme built with **CSS custom properties** for consistency across components
 
-- Personalized recommendation engine
-- AI-powered policy explanation
-- Claims guidance workflows
-- Multilingual support architecture
-- Conversational AI design
-- User-centric healthcare experience
-
+<br/>
 </details>
 
 <details>
-<summary><b>Ransomware Detection using Machine Learning</b></summary>
+<summary><b>🔐 Fraud Detection Pipeline — Big Data Analytics</b></summary>
+<br/>
 
-### Project Overview
+A **distributed fraud detection system** designed for financial transaction datasets, built on the Hadoop ecosystem with an Isolation Forest anomaly detection model. The pipeline processes transactions at scale using Apache Pig for data transformation, with MongoDB as the operational store for flagged anomalies.
 
-Research-focused cybersecurity project to classify ransomware and benign applications using machine learning techniques.
+| Attribute | Details |
+|---|---|
+| **Stack** | Python · Apache Hadoop · Apache Pig · Isolation Forest · MongoDB · Matplotlib |
+| **Scale** | Distributed processing across Hadoop cluster |
+| **Performance** | Batch anomaly scoring with configurable contamination threshold |
+| **Impact** | Demonstrates production-grade anomaly detection for financial fraud use cases |
+| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
 
-| Category | Details |
-|-----------|----------|
-| Stack | Python, Scikit-Learn, Pandas |
-| Scale | Security Dataset Analysis |
-| Performance | Multi-Model Benchmarking |
-| Security | Malware Classification Pipeline |
-| Impact | Threat Detection Enhancement |
-| Repository | GitHub Repository |
+**Key Engineering Decisions:**
+- **Isolation Forest** selected for its O(n log n) training complexity and strong performance on high-dimensional tabular data without requiring labeled fraud examples
+- **Apache Pig** abstracts MapReduce complexity, enabling SQL-like transformation logic at Hadoop scale
+- MongoDB chosen as output store for its flexible schema — fraud feature vectors vary in dimensionality across transaction types
 
-#### Engineering Highlights
-
-- Feature extraction workflows
-- Entropy-based analysis
-- Logistic Regression implementation
-- Random Forest benchmarking
-- SVM experimentation
-- Comparative evaluation framework
-
+<br/>
 </details>
+
+<br/>
 
 ---
 
-# Experience
+## 💼 Experience
 
-## AI/ML Intern — SB Solutions
+<div align="center">
 
-**Duration:** 2025
+### AI Engineering Intern
+**ZF Friedrichshafen AG** · Internship
+*2024*
 
-Worked on multiple AI and NLP-based projects involving model research, training, inference, evaluation, deployment, and solution engineering.
+</div>
 
-### Scope of Work
+ZF Friedrichshafen AG is a global Fortune 500 automotive technology supplier with operations across 160+ countries. Within the **C Division / DIWIA team**, I contributed to the design and delivery of AI-powered engineering tools that directly augmented the productivity of the technical documentation and requirements management workflows.
 
-- Developed NLP-based text summarization workflows
-- Built OCR processing pipelines
-- Performed model benchmarking and evaluation
-- Implemented social network analysis solutions
-- Conducted keyword extraction experiments
-- Integrated AI APIs and deployment pipelines
-- Managed GitHub repositories and documentation
+- Built a **production LLM-based semantic QA system** enabling natural language querying of technical documentation using sentence-transformer embeddings and cosine similarity retrieval
+- Engineered **automated requirements traceability tooling** that linked engineering specifications to implementation artifacts, reducing manual cross-referencing effort
+- Delivered a **self-contained HTML asset management system** embedding 187 enterprise assets into a zero-dependency, air-gap-deployable interface for the DIWIA team
+- Operated within an **enterprise software development lifecycle** — requirements gathering, design review, iterative delivery, and stakeholder sign-off
 
-### Skills
+<div align="center">
 
-`Python` `NLP` `Machine Learning` `OCR` `GitHub` `API Integration` `Model Evaluation`
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LLM Engineering](https://img.shields.io/badge/LLM%20Engineering-7C3AED?style=flat-square&logoColor=white)
+![Sentence Transformers](https://img.shields.io/badge/Sentence--Transformers-4F46E5?style=flat-square&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-6D28D9?style=flat-square&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG%20Pipelines-8B5CF6?style=flat-square&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+</div>
+
+<br/>
 
 ---
 
-# Achievements
+## 🏆 Achievements
 
 <div align="center">
 
 | Recognition | Details |
-|------------|---------|
-| AI/ML Projects | Successfully delivered multiple AI-powered applications |
-| Research Experience | Worked on cybersecurity and machine learning research |
-| Open Source Learning | Active contributor and GitHub practitioner |
-| Academic Excellence | Strong foundation in CS, Mathematics, and Software Engineering |
-| Hackathons | Participated in AI, ML, and Product Innovation Challenges |
-| GATE Preparation | Dedicated Computer Science preparation pathway |
+|---|---|
+| 🎖 **Academic Excellence** | 9.3 CGPA in B.Tech Computer Science (Data Science) |
+| 🏭 **Enterprise AI Deployment** | Shipped production AI tooling at ZF Friedrichshafen AG (Fortune 500) |
+| 🔬 **Research-Oriented Engineering** | Built and documented novel semantic retrieval systems for domain-specific corpora |
+| 📊 **Data Science Competition Participant** | Competed in Kaggle and institutional data science challenges |
+| 💡 **Open Source Contributor** | Active contributions to developer tooling and AI/ML projects |
+| 🎓 **Dean's List Equivalent** | Consistently ranked in top academic cohort across CS programme |
 
 </div>
 
----
-
-# Certifications
-
-### AWS
-
-![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-
-### Oracle
-
-![Oracle Database](https://img.shields.io/badge/Oracle-Database-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-
-### NPTEL
-
-![NPTEL](https://img.shields.io/badge/NPTEL-Elite-7B2CBF?style=for-the-badge)
-
-### Cisco
-
-![Cisco Networking](https://img.shields.io/badge/Cisco-Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+<br/>
 
 ---
 
-# Coding Profiles
+## 📜 Certifications
 
 <div align="center">
 
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-Problem_Solver-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"/>
-</a>
+### ☁️ Amazon Web Services
 
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-Coding_Profile-0F9D58?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
+[![AWS Cloud Foundations](https://img.shields.io/badge/AWS-Cloud%20Foundations-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/training/)
+[![AWS Machine Learning](https://img.shields.io/badge/AWS-Machine%20Learning%20Foundations-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)](https://aws.amazon.com/training/)
 
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-Algorithms-00EA64?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
+### 🔷 Oracle
 
-<a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-Competitive_Programming-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
+[![Oracle Cloud Infrastructure](https://img.shields.io/badge/Oracle-Cloud%20Infrastructure%20Foundations-F80000?style=for-the-badge&logo=oracle&logoColor=white)](https://education.oracle.com/)
+[![Oracle Data Management](https://img.shields.io/badge/Oracle-Data%20Management-F80000?style=for-the-badge&logo=oracle&logoColor=white)](https://education.oracle.com/)
+
+### 🎓 NPTEL
+
+[![NPTEL Python](https://img.shields.io/badge/NPTEL-Programming%20in%20Python-0078D4?style=for-the-badge&logo=python&logoColor=white)](https://nptel.ac.in/)
+[![NPTEL Data Science](https://img.shields.io/badge/NPTEL-Data%20Science%20for%20Engineers-0078D4?style=for-the-badge&logo=numpy&logoColor=white)](https://nptel.ac.in/)
+[![NPTEL Machine Learning](https://img.shields.io/badge/NPTEL-Introduction%20to%20Machine%20Learning-0078D4?style=for-the-badge&logo=tensorflow&logoColor=white)](https://nptel.ac.in/)
+
+### 🌐 Cisco
+
+[![Cisco Network Essentials](https://img.shields.io/badge/Cisco-Network%20Essentials-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.netacad.com/)
+[![Cisco Cybersecurity](https://img.shields.io/badge/Cisco-Introduction%20to%20Cybersecurity-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://www.netacad.com/)
 
 </div>
 
+<br/>
+
 ---
 
-# GitHub Analytics
+## 💻 Coding Profiles
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=your-github&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=your-github&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-github&layout=compact&theme=tokyonight&hide_border=true"/>
+[![LeetCode](https://img.shields.io/badge/LeetCode-Problem%20Solver-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/manaswini-k/)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Active%20Coder-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/manaswini-k/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-Certified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/manaswini-k)
+[![CodeChef](https://img.shields.io/badge/CodeChef-Competitive-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/manaswini_k)
 
 </div>
 
+<br/>
+
 ---
 
-# GitHub Trophies
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=your-github&theme=algolia&no-frame=true&margin-w=10&row=2&column=4"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=manaswini-k&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=4F46E5&text_color=C4B5FD&ring_color=7C3AED&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manaswini-k&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=C4B5FD&langs_count=8"/>
 
 </div>
-
----
-
-# Contribution Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=your-github&theme=react-dark&hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=manaswini-k&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=4F46E5&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=6D28D9&currStreakNum=A78BFA&sideNums=A78BFA" />
 
 </div>
 
+<br/>
+
 ---
 
-# Contribution Snake
+## 🏅 GitHub Trophies
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/your-github/your-github/output/github-contribution-grid-snake-dark.svg"/>
+[![trophy](https://github-profile-trophy.vercel.app/?username=manaswini-k&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7&title=MultiLanguage,Commits,Repositories,Stars,Followers,Issues,PullRequest)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
+<br/>
+
 ---
 
-# Current Focus
+## 📈 Contribution Activity
+
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=manaswini-k&bg_color=0D1117&color=A78BFA&line=7C3AED&point=4F46E5&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Activity%20Graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+</div>
+
+<br/>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manaswini-k/manaswini-k/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manaswini-k/manaswini-k/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/manaswini-k/manaswini-k/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+</div>
+
+<br/>
+
+---
+
+## 🎯 Current Focus
 
 ```yaml
-Learning:
-  - Advanced Data Structures & Algorithms
-  - Generative AI Systems
-  - LLM Engineering
-  - MLOps & Model Deployment
-  - Cloud Native Development
+current_focus:
+  learning:
+    - "Advanced DSA: Topological Sort, Dijkstra, Dynamic Programming"
+    - "System Design: Distributed systems, scalable architecture patterns"
+    - "Agentic AI: Multi-agent orchestration, tool-use, memory systems"
+    - "ML Systems: Model serving, vector indexing at scale, MLOps"
 
-Building:
-  - AI Health Insurance Navigator
-  - Intelligent OCR Systems
-  - Full Stack AI Applications
-  - Open Source Projects
+  building:
+    - "Production RAG pipelines with multi-stage retrieval and reranking"
+    - "Full-stack AI applications with Next.js and FastAPI backends"
+    - "Open-source LLM tooling and developer productivity systems"
 
-Exploring:
-  - Agentic AI
-  - RAG Architectures
-  - Multimodal Models
-  - AI Product Engineering
+  exploring:
+    - "Frontier model capabilities: reasoning, code generation, multimodality"
+    - "Graph-based retrieval augmented generation (GraphRAG)"
+    - "Efficient inference: quantization, speculative decoding, KV-cache optimization"
 
-Open_To:
-  - Software Engineering Internships
-  - AI/ML Roles
-  - Open Source Collaboration
-  - Research Opportunities
-  - Product Development Teams
+  open_to:
+    - "AI/ML Engineering roles at product-based companies"
+    - "Full-stack engineering with AI integration"
+    - "Research internships in NLP and Information Retrieval"
+    - "Open-source collaboration on LLM and developer tooling"
+
+  target_companies:
+    tier_1: ["Google", "Amazon", "Microsoft", "Meta", "Apple"]
+    product_based: ["Zepto", "Swiggy", "Razorpay", "CRED", "Groww", "PhonePe"]
+    deep_tech: ["Cohere", "Mistral", "Hugging Face", "Scale AI"]
 ```
+
+<br/>
 
 ---
 
-# Connect
+## 🤝 Connect
 
 <div align="center">
 
-<a href="mailto:manaswinik3006@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/your-linkedin">
-<img src="https://img.shields.io/badge/LinkedIn-Network-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/your-github">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://your-portfolio.com">
-<img src="https://img.shields.io/badge/Portfolio-Visit-7B2CBF?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+[![Gmail](https://img.shields.io/badge/Gmail-Drop%20a%20Message-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manaswini.k@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/manaswini-k)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manaswini-k)
+[![Portfolio](https://img.shields.io/badge/Portfolio-See%20More-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/manaswini-k)
 
 </div>
 
+<br/>
+
 ---
 
 <div align="center">
 
-*"Engineering intelligent systems today to solve tomorrow's challenges."*
+*"Engineers who understand the product build systems that matter. Engineers who understand the user build systems that last."*
 
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:4B0082,25:6A0DAD,50:7B2CBF,75:4361EE,100:3A0CA3"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=fadeIn" width="100%"/>
 
 </div>
