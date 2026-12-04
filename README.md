@@ -32,10 +32,9 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Now-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/manaswini-k)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/manaswini-k)
-[![Email](https://img.shields.io/badge/Gmail-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:manaswini.k@email.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/manaswini-k)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/www.linkedin.com/manaswini-koratagiri-148952284)
+[![Email](https://img.shields.io/badge/Gmail-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](manaswinik3006@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DSManaswinik)
 
 </div>
 
@@ -144,7 +143,7 @@ A **research-grade machine learning pipeline** for classifying ransomware and be
 | **Performance** | Comparative F1/precision/recall analysis across 4 oversampling strategies |
 | **Explainability** | Logistic Regression chosen as interpretable baseline; full coefficient analysis |
 | **Impact** | Conference paper submitted — ICCCT 2026 |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
+
 
 **Key Engineering Decisions:**
 - **Logistic Regression** selected as the baseline for interpretability — black-box models are unacceptable in security-critical classification without attribution
@@ -167,7 +166,7 @@ A **machine learning system for predicting hospital bed occupancy** based on ICU
 | **Scale** | Multi-feature regression across healthcare operational variables |
 | **Performance** | R² score of **0.85** — strong predictive accuracy for capacity planning |
 | **Impact** | Enables data-driven hospital resource allocation and proactive capacity management |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
+
 
 **Key Engineering Decisions:**
 - **Random Forest** selected for its robustness to multicollinearity across correlated healthcare features (ICU, ventilator, COVID metrics)
@@ -190,7 +189,7 @@ An **enterprise-grade traceability automation pipeline** built during my AI inte
 | **Performance** | Automated annotation injection at scale; Sphinx-based documentation build |
 | **Security** | On-premise processing; no proprietary code leaves internal infrastructure |
 | **Impact** | Eliminated manual cross-referencing; standardized traceability across engineering artifacts |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
+
 
 **Key Engineering Decisions:**
 - Chose **ARXML parsing** over regex-based extraction for robustness to schema variations across AUTOSAR component types
@@ -213,7 +212,7 @@ An **enterprise semantic question-answering system** enabling natural language q
 | **Performance** | Sub-second semantic retrieval; high-precision answer extraction |
 | **Security** | On-premise embedding generation; no document data leaves internal infrastructure |
 | **Impact** | Automated requirements traceability; reduced manual documentation lookup effort |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
+
 
 **Key Engineering Decisions:**
 - **Sentence-Transformers** over sparse BM25 retrieval for semantic coverage of domain-specific automotive engineering terminology
