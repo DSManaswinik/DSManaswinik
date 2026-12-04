@@ -233,7 +233,7 @@ A **Python automation tool** for intelligent file classification and organizatio
 | **Stack** | Python · os · shutil · Git |
 | **Scale** | File system automation — configurable classification rules |
 | **Impact** | Eliminates manual file management overhead; demonstrates automation-first engineering mindset |
-| **Repository** | [![GitHub](https://img.shields.io/badge/View%20Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/manaswini-k) |
+
 
 <br/>
 </details>
@@ -430,73 +430,7 @@ Applied statistical techniques and Python-based tools to analyze restaurant data
 
 <br/>
 
----
 
-## 💻 Coding Profiles
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Problem%20Solver-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/manaswini-k/)
-[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-Active%20Coder-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://www.geeksforgeeks.org/user/manaswini-k/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-Certified-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/manaswini-k)
-[![CodeChef](https://img.shields.io/badge/CodeChef-Competitive-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/manaswini_k)
-
-</div>
-
-<br/>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=manaswini-k&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&icon_color=4F46E5&text_color=C4B5FD&ring_color=7C3AED&count_private=true"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manaswini-k&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=7C3AED&text_color=C4B5FD&langs_count=8"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=manaswini-k&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=4F46E5&currStreakLabel=C4B5FD&sideLabels=C4B5FD&dates=6D28D9&currStreakNum=A78BFA&sideNums=A78BFA" />
-
-</div>
-
-<br/>
-
----
-
-<br/>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=manaswini-k&bg_color=0D1117&color=A78BFA&line=7C3AED&point=4F46E5&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Activity%20Graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
-<br/>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/manaswini-k/manaswini-k/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/manaswini-k/manaswini-k/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/manaswini-k/manaswini-k/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-</div>
-
-<br/>
-
----
 
 ## 🎯 Current Focus
 
